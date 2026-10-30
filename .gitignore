@@ -1,0 +1,14 @@
+MEMORY.md
+memory/
+USER.md
+*.bak
+*.tmp
+*.log
+.DS_Store
+node_modules/
+venv/
+.env
+__pycache__/
+*.json
+!skills/**/package.json
+DREAMS.md
