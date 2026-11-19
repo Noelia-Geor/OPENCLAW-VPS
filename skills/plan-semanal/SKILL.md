@@ -1,6 +1,6 @@
 ---
 name: plan-semanal
-description: Convierte tareas y prioridades semanales en una lista de tareas en Google Tasks y bloques de tiempo en Google Calendar. Integra resumen-diario para identificar prioridades.
+description: Convierte tareas y prioridades semanales en una lista de tareas en Google Tasks y bloques de tiempo en Google Calendar.
 ---
 
 # Skill: plan-semanal
@@ -21,8 +21,7 @@ Crear un plan semanal accionable para Noelia:
   - "¿Cuántas horas puedes dedicar a [tarea específica]?"
 
 ### 2. Identificar prioridades
-- Usa los principios de `resumen-diario` para ordenar por importancia/urgencia
-- Clasifica cada tarea:
+- Clasifica cada tarea por importancia y urgencia (mismos criterios que `resumen-diario`):
   - **Alta:** Crítica para esta semana
   - **Media:** Importante pero flexible
   - **Baja:** Deseable si hay tiempo
@@ -84,6 +83,7 @@ Incluir confirmación explícita de que se crearon items reales:
 
 ## Integración con otras skills
 
-- **resumen-diario:** Se usa el mismo principio de priorización (importancia + urgencia)
-- El plan semanal contiene 5-7 `resumen-diario` (uno por día)
-- Si Noelia solicita "resumen de hoy" durante la semana, `resumen-diario` extrae las prioridades del día del plan semanal
+- **resumen-diario:** Ambas usan los mismos criterios de priorización (importancia + urgencia)
+- **Independencia:** plan-semanal no ejecuta ni depende de resumen-diario; es completamente independiente
+- **Contexto compartido:** Si Noelia solicita "resumen de hoy" durante una semana planificada, `resumen-diario` puede usar el plan semanal como contexto para confirmar prioridades del día específico
+- **Sin generación múltiple:** plan-semanal crea UN plan semanal cohesivo, no 7 resúmenes diarios separados
